@@ -1,0 +1,3 @@
+The engine for the Game Space will be partially based on an already established open source game engine called [Effect Games](https://github.com/jhuckaby/Effect-Games). The license is MIT, which means that the source code is open to be used for free, for personal or commercial use. Here is a link to a Mario game that they made using the enigne: [Mario](http://www.effectgames.com/games/mariodemo/)
+
+The Game Space will basically use an updated version of the engine and will be accessible through the client browser, rather than as an offline app. The physics and design of the engine needs to be updated before trying to adjust it to the browser
