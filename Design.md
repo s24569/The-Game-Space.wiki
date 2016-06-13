@@ -9,6 +9,4 @@ Here are a few examples of flat design:
 ![Pika Pika](https://s-media-cache-ak0.pinimg.com/736x/49/4b/de/494bdefe6e5fa0d0655c9a1e7e89192e.jpg)
 Here are some examples of Material Design:
 
-![Youtube Music](http://assets.materialup.com/uploads/ebb80472-2130-4c4d-9469-fd5cf21c5bf0/preview.png)
-
-![Snapchat Transition](http://assets.materialup.com/uploads/d9540057-630b-44a9-9969-71d1d83ec816/preview.gif)
+![Calculator](https://lh4.googleusercontent.com/cZ65lqaG7OzgY65eaSKR1FjdffXoBEZdL-71FmrcdHYveQ04Q8Qw2TxT_-kXE8dnhzW8JQ-PXgKKPTpLo1btyJswSendLZCcpaSO4UI5dVpGg6C4Wek_DUcl5-QLVvb8Mg)
