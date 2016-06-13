@@ -1,3 +1,5 @@
 The ads will be coded in HTML5 and will be interactive in the sense that the advertisers have to include at least one level demo within the ad that the viewer can play, so that ads won't present an annoyance, but an addition feature to the Game Space that the user can enjoy.
 
 ![McDonalds Interactive Advertisement](https://media.licdn.com/mpr/mpr/shrinknp_800_800/AAEAAQAAAAAAAALZAAAAJGE0OWE1YzliLTNjODItNDZhOC1iZDMzLTBkNDcyNWVmYjNhOQ.jpg)
+
+There will also be an option that users can use that will allow them to advertise their need for a specific new member. For example, if the administrator of the game is in need of a graphic designer, they can pay for an ad that will be directed at people who enjoy designing games rather than building them, in hopes of getting artistic talent on their project
