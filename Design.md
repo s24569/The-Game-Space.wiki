@@ -10,3 +10,5 @@ Here are a few examples of flat design:
 Here are some examples of Material Design:
 
 ![Calculator](https://lh4.googleusercontent.com/cZ65lqaG7OzgY65eaSKR1FjdffXoBEZdL-71FmrcdHYveQ04Q8Qw2TxT_-kXE8dnhzW8JQ-PXgKKPTpLo1btyJswSendLZCcpaSO4UI5dVpGg6C4Wek_DUcl5-QLVvb8Mg)
+
+![Google Design](http://blog.webbb.be/assets/posts/2014/material-design/material-design-3-jovie-brett.gif)
